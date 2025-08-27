@@ -1,0 +1,21 @@
+*{
+  box-sizing: border-box;
+}
+.container{
+  width: 80%;
+  margin: 0 auto;
+}
+a{
+  text-decoration: none;
+}
+p,h1,h3{
+  margin: 0 !important;
+  margin-bottom: 0 !important;
+}
+body{
+  background-color: #F7F7F7;
+}
+ol,ul{
+  margin: 0 !important;
+  margin-bottom: 0 !important;
+}

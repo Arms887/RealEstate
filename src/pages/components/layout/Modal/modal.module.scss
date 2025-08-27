@@ -1,0 +1,68 @@
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+// .modal {
+//   background: #fff;
+//   border-radius: 12px;
+//   padding: 25px;
+//   max-width: 1400px;
+//   width: 90%;       // или overflow-x/overflow-y
+//   -ms-overflow-style: none;  // для IE и Edge
+//   scrollbar-width: none; 
+//   position: relative;
+//   max-height: 80vh;   /* ограничиваем по высоте */
+//   overflow-y: auto;   /* включаем скролл только внутри модалки */
+// }
+.modal {
+  background: #fff;
+  border-radius: 12px;
+  padding: 25px;
+  max-width: 1400px;
+  width: 90%;
+  max-height: 80vh;
+  overflow-y: auto;
+  position: relative;
+
+  /* Скрываем скроллбар по умолчанию */
+  &::-webkit-scrollbar {
+    width: 8px; /* ширина полосы */
+    opacity: 0;
+  }
+
+  &::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background: #999;
+    border-radius: 4px;
+  }
+
+  /* Делаем его видимым только при наведении */
+  &:hover::-webkit-scrollbar {
+    opacity: 1;
+  }
+}
+.closeBtn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: transparent;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.content {
+  padding: 10px 0;
+}

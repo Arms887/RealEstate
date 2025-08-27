@@ -1,0 +1,72 @@
+.headerMainBlock {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.BuyRent {
+    display: flex;
+    align-items: center;
+}
+
+.headerBlock {
+    background-color: transparent;
+    padding: 16px 0;
+    position: fixed;
+    width: 100%;
+    border-bottom: 1px solid rgba(190, 190, 190, 0.13);
+    transition: all 0.5s;
+    z-index: 55;
+}
+
+.BuyRent {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+
+    p {
+        font-size: 14px;
+        color: #ffffff;
+        font-weight: 600;
+    }
+}
+
+.headerRight {
+    display: flex;
+    align-items: center;
+
+    select {
+        background-color: transparent;
+        border: none;
+        outline: none;
+        color: #ffffff;
+        font-size: 14px;
+        font-weight: 600;
+    }
+
+    button {
+        background-color: transparent;
+        font-size: 14px;
+        color: #ffffff;
+        font-weight: 600;
+        border: 1px solid transparent;
+        margin-left: 20px;
+    }
+}
+
+.scrolled {
+    background-color: #fff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    transition: all 0.5s;
+
+    p,
+    button,
+    select ,
+    .selectLanguage span{
+        color: #000000 !important;
+    }
+}
+.selectLanguage span{
+    color: #ffffff !important;
+    font-weight: 600 !important;
+}

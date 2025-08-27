@@ -1,0 +1,64 @@
+.FirstSectionMainBlock {
+    background-image: url('./../../public/assets/img/1da22133e800a3533c33f564de0b91cf774ae63b.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.FirstSectionContent {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 300px 0 260px 0;
+    text-align: center;
+
+    h1 {
+        font-size: 52px;
+        font-weight: 600;
+        color: #ffffff;
+    }
+
+    h3 {
+        font-size: 30px;
+        font-weight: 400;
+        color: #ffffff;
+    }
+}
+
+.SecondSectionMainBlock {
+    margin-top: 115px;
+    display: flex;
+    flex-direction: column;
+    gap: 29px;
+}
+
+.ThirdSectionLeft {
+    ul {
+        text-transform: none;
+        list-style: none;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    ul li {
+        display: flex;
+        align-items: start;
+        gap: 16px;
+        a{
+            font-size: 15px;
+    font-weight: 600;
+    color: #181A20;
+        }
+    }
+}
+
+.ThirdSectionLeft p {
+    font-size: 15px;
+    font-weight: 600;
+    color: #181A20;
+}

@@ -1,0 +1,24 @@
+{
+    "Featured Listings": "Featured Listings",
+    "ViewAll": "ViewAll",
+    "Discover all featured listings": "Discover all featured listings",
+    "MainPageTitle": "Domey - Instantly Homey",
+    "MainPageText": "The First AI-powered Real Estate Search",
+    "SearcherPlaceholder": "Describe your desired property, location, and purpose - our AI finds the best match",
+    "SearcherAI": "Ai Search",
+    "SearcherTraditional": "Traditional Search",
+    "Bed":"Beds",
+    "Bath" : "Bath",
+    "ForSale" : "For Sale",
+    "ThirdSectTitle" : "Discover your ideal home with DOMEY.",
+    "WhyChooseUs": {
+    "title": "Why choose us?",
+    "features": [
+      "Smart Matching: AI finds only relevant listings for you",
+      "Fast Search: Browse thousands of properties instantly with human like experience",
+      "Personalized Experience: Discover homes that match your lifestyle, needs, and budget perfectly",
+      "Exclusive Agents: Access to a network of exclusive real estate agents ready to assist"
+    ],
+    "cta": "Start your smarter search today and discover your ideal place in seconds."
+  }
+}

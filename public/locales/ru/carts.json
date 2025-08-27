@@ -1,0 +1,132 @@
+{
+  "carts": [
+    {
+      "imgsrc": "/assets/img/18a9ad6ae180db6222a9dcede882f38c4f7381ca.jpg",
+      "homeName": "Роскошный семейный дом",
+      "homeGeo": "Бродвей, Бруклин",
+      "bedQuantity": "6",
+      "bathQuantity": "4",
+      "geoSize": "200",
+      "cost": "156744"
+    },
+    {
+      "imgsrc": "/assets/img/06856c49ec8fb21c90f1c5314db6486439c2d337.jpg",
+      "homeName": "Современная квартира",
+      "homeGeo": "Даунтаун, Манхэттен",
+      "bedQuantity": "3",
+      "bathQuantity": "2",
+      "geoSize": "120",
+      "cost": "98000"
+    },
+    {
+      "imgsrc": "/assets/img/a5567c835d14932dd61d89cbe49bba188ddf51a4.jpg",
+      "homeName": "Уютный загородный дом",
+      "homeGeo": "Мэйпл-стрит, Квинс",
+      "bedQuantity": "4",
+      "bathQuantity": "3",
+      "geoSize": "180",
+      "cost": "134500"
+    },
+    {
+      "imgsrc": "/assets/img/e0b84b558653fc6e03589419db65a3819146775f.jpg",
+      "homeName": "Вилла на пляже",
+      "homeGeo": "Побережье Малибу",
+      "bedQuantity": "5",
+      "bathQuantity": "5",
+      "geoSize": "300",
+      "cost": "425000"
+    },
+    {
+      "imgsrc": "/assets/img/18a9ad6ae180db6222a9dcede882f38c4f7381ca.jpg",
+      "homeName": "Деревянный горный коттедж",
+      "homeGeo": "Аспен, Колорадо",
+      "bedQuantity": "4",
+      "bathQuantity": "2",
+      "geoSize": "150",
+      "cost": "210000"
+    },
+    {
+      "imgsrc": "/assets/img/06856c49ec8fb21c90f1c5314db6486439c2d337.jpg",
+      "homeName": "Роскошный пентхаус",
+      "homeGeo": "Аппер Ист Сайд, Манхэттен",
+      "bedQuantity": "6",
+      "bathQuantity": "6",
+      "geoSize": "350",
+      "cost": "750000"
+    },
+    {
+      "imgsrc": "/assets/img/06856c49ec8fb21c90f1c5314db6486439c2d337.jpg",
+      "homeName": "Современная квартира",
+      "homeGeo": "Даунтаун, Манхэттен",
+      "bedQuantity": "3",
+      "bathQuantity": "2",
+      "geoSize": "120",
+      "cost": "98000"
+    },
+    {
+      "imgsrc": "/assets/img/a5567c835d14932dd61d89cbe49bba188ddf51a4.jpg",
+      "homeName": "Уютный загородный дом",
+      "homeGeo": "Мэйпл-стрит, Квинс",
+      "bedQuantity": "4",
+      "bathQuantity": "3",
+      "geoSize": "180",
+      "cost": "134500"
+    }
+    ,
+    {
+      "imgsrc": "/assets/img/06856c49ec8fb21c90f1c5314db6486439c2d337.jpg",
+      "homeName": "Современная квартира",
+      "homeGeo": "Даунтаун, Манхэттен",
+      "bedQuantity": "3",
+      "bathQuantity": "2",
+      "geoSize": "120",
+      "cost": "98000"
+    },
+    {
+      "imgsrc": "/assets/img/a5567c835d14932dd61d89cbe49bba188ddf51a4.jpg",
+      "homeName": "Уютный загородный дом",
+      "homeGeo": "Мэйпл-стрит, Квинс",
+      "bedQuantity": "4",
+      "bathQuantity": "3",
+      "geoSize": "180",
+      "cost": "134500"
+    }
+    ,
+    {
+      "imgsrc": "/assets/img/06856c49ec8fb21c90f1c5314db6486439c2d337.jpg",
+      "homeName": "Современная квартира",
+      "homeGeo": "Даунтаун, Манхэттен",
+      "bedQuantity": "3",
+      "bathQuantity": "2",
+      "geoSize": "120",
+      "cost": "98000"
+    },
+    {
+      "imgsrc": "/assets/img/a5567c835d14932dd61d89cbe49bba188ddf51a4.jpg",
+      "homeName": "Уютный загородный дом",
+      "homeGeo": "Мэйпл-стрит, Квинс",
+      "bedQuantity": "4",
+      "bathQuantity": "3",
+      "geoSize": "180",
+      "cost": "134500"
+    },
+    {
+      "imgsrc": "/assets/img/06856c49ec8fb21c90f1c5314db6486439c2d337.jpg",
+      "homeName": "Современная квартира",
+      "homeGeo": "Даунтаун, Манхэттен",
+      "bedQuantity": "3",
+      "bathQuantity": "2",
+      "geoSize": "120",
+      "cost": "98000"
+    },
+    {
+      "imgsrc": "/assets/img/a5567c835d14932dd61d89cbe49bba188ddf51a4.jpg",
+      "homeName": "Уютный загородный дом",
+      "homeGeo": "Мэйпл-стрит, Квинс",
+      "bedQuantity": "4",
+      "bathQuantity": "3",
+      "geoSize": "180",
+      "cost": "134500"
+    }
+  ]
+}

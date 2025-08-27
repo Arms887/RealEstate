@@ -1,0 +1,28 @@
+
+// media
+// @media only screen and (max-width:576px) {
+// .sectionHeader{
+//   flex-direction: column;
+// }
+
+// }
+.blockTitle{
+    display: flex;
+    flex-direction: column; 
+    gap: 7px;
+}
+.blockTitleText{
+    font-size: 30px;
+    font-weight: 600;
+    color: #181A20;
+}
+.blockTitleBottom{
+    display: flex;
+    justify-content: space-between;
+}
+.left{
+    p{
+        font-size: 14px;
+        color: #717171;
+    }
+}
