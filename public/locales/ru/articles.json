@@ -1,0 +1,19 @@
+{
+  "articles": [
+    {
+      "imgsrc": "/assets/img/article1.jpg",
+      "articleTitle": "Лучшие канадские города для езды на велосипеде и прогулок",
+      "articleText": "Lorem ipsum dolor sit amet, consectetur adipiscing. Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+    },
+    {
+      "imgsrc": "/assets/img/article2.jpg",
+      "articleTitle": "Апартаменты Diamond Manor в Нью-Йорке и услуги",
+      "articleText": "Lorem ipsum dolor sit amet, consectetur adipiscing. Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+    },
+    {
+      "imgsrc": "/assets/img/article3.jpg",
+      "articleTitle": "7 простых способов, чтобы игрушки детей не захватывали ваш дом",
+      "articleText": "Lorem ipsum dolor sit amet, consectetur adipiscing. Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+    }
+  ]
+}

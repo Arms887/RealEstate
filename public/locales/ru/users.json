@@ -1,0 +1,64 @@
+{
+  "users": [
+    {
+      "userImgsrc": "/assets/img/6fb020d9fa2fb43fbe838d5dcae2aa955fe989e4.jpg",
+      "userName": "John Smith",
+      "userPosition": "Старший агент по недвижимости",
+      "userPropQuantity": 24
+    },
+    {
+      "userImgsrc": "/assets/img/user2.jpg",
+      "userName": "Emily Johnson",
+      "userPosition": "Консультант по недвижимости",
+      "userPropQuantity": 18
+    },
+    {
+      "userImgsrc": "/assets/img/user3.jpg",
+      "userName": "Michael Brown",
+      "userPosition": "Специалист по элитной недвижимости",
+      "userPropQuantity": 30
+    },
+    {
+      "userImgsrc": "/assets/img/user4.jpg",
+      "userName": "Sophia Davis",
+      "userPosition": "Жилой агент",
+      "userPropQuantity": 15
+    },
+    {
+      "userImgsrc": "/assets/img/user5.jpg",
+      "userName": "Daniel Wilson",
+      "userPosition": "Эксперт по коммерческой недвижимости",
+      "userPropQuantity": 12
+    },
+    {
+      "userImgsrc": "/assets/img/user2.jpg",
+      "userName": "Olivia Martinez",
+      "userPosition": "Брокер по недвижимости",
+      "userPropQuantity": 27
+    },
+    {
+      "userImgsrc": "/assets/img/user3.jpg",
+      "userName": "James Anderson",
+      "userPosition": "Советник по инвестиционной недвижимости",
+      "userPropQuantity": 20
+    },
+    {
+      "userImgsrc": "/assets/img/user4.jpg",
+      "userName": "Emma Thompson",
+      "userPosition": "Специалист по недвижимости для первичных покупателей",
+      "userPropQuantity": 14
+    },
+    {
+      "userImgsrc": "/assets/img/user5.jpg",
+      "userName": "William Garcia",
+      "userPosition": "Консультант по недвижимости",
+      "userPropQuantity": 22
+    },
+    {
+      "userImgsrc": "/assets/img/user3.jpg",
+      "userName": "Mia Rodriguez",
+      "userPosition": "Эксперт по аренде недвижимости",
+      "userPropQuantity": 19
+    }
+  ]
+}

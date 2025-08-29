@@ -1,0 +1,64 @@
+{
+  "users": [
+    {
+      "userImgsrc": "/assets/img/6fb020d9fa2fb43fbe838d5dcae2aa955fe989e4.jpg",
+      "userName": "John Smith",
+      "userPosition": "Senior Real Estate Agent",
+      "userPropQuantity": 24
+    },
+    {
+      "userImgsrc": "/assets/img/user2.jpg",
+      "userName": "Emily Johnson",
+      "userPosition": "Property Consultant",
+      "userPropQuantity": 18
+    },
+    {
+      "userImgsrc": "/assets/img/user3.jpg",
+      "userName": "Michael Brown",
+      "userPosition": "Luxury Property Specialist",
+      "userPropQuantity": 30
+    },
+    {
+      "userImgsrc": "/assets/img/user4.jpg",
+      "userName": "Sophia Davis",
+      "userPosition": "Residential Agent",
+      "userPropQuantity": 15
+    },
+    {
+      "userImgsrc": "/assets/img/user5.jpg",
+      "userName": "Daniel Wilson",
+      "userPosition": "Commercial Property Expert",
+      "userPropQuantity": 12
+    },
+    {
+      "userImgsrc": "/assets/img/user2.jpg",
+      "userName": "Olivia Martinez",
+      "userPosition": "Real Estate Broker",
+      "userPropQuantity": 27
+    },
+    {
+      "userImgsrc": "/assets/img/user3.jpg",
+      "userName": "James Anderson",
+      "userPosition": "Investment Property Advisor",
+      "userPropQuantity": 20
+    },
+    {
+      "userImgsrc": "/assets/img/user4.jpg",
+      "userName": "Emma Thompson",
+      "userPosition": "First-time Buyer Specialist",
+      "userPropQuantity": 14
+    },
+    {
+      "userImgsrc": "/assets/img/user5.jpg",
+      "userName": "William Garcia",
+      "userPosition": "Real Estate Consultant",
+      "userPropQuantity": 22
+    },
+    {
+      "userImgsrc": "/assets/img/user3.jpg",
+      "userName": "Mia Rodriguez",
+      "userPosition": "Rental Property Expert",
+      "userPropQuantity": 19
+    }
+  ]
+}

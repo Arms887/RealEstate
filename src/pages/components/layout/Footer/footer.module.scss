@@ -1,0 +1,116 @@
+.footer {
+  background: #181A20;
+  color: #ddd;
+  padding: 59px 0 21px 0;
+.footerRightCol{
+    max-width: 444px;
+}
+  .logo {
+    margin-bottom: 26px;
+
+  }
+
+  .desc {
+    font-size: 14px;
+    color: #BEBDBD;
+    margin-bottom: 37px !important;
+    line-height: 24px;
+  }
+
+  h4 {
+    color: #fff;
+    margin-bottom: 12px;
+    font-size: 16px;
+  }
+
+  ul {
+    list-style: none;
+    padding: 0;
+
+    li {
+      margin-bottom: 8px;
+      cursor: pointer;
+      transition: 0.2s;
+
+      &:hover {
+        color: #fff;
+      }
+    }
+  }
+.socialRow{
+    margin-bottom: 24px;
+    a{
+        font-size: 14px;
+        font-weight: 400;
+        color: #BEBDBD;
+    }
+}
+  .socialTitle {
+    margin-top: 16px;
+    font-weight: 600;
+    font-size: 14px;
+    color: #fff;
+  }
+
+  .socials {
+    margin-top: 10px;
+
+    svg {
+      font-size: 20px;
+      margin-right: 12px;
+      cursor: pointer;
+      transition: 0.2s;
+
+      &:hover {
+        color: #fff;
+      }
+    }
+  }
+
+  .bottom {
+    border-top: 1px solid #333;
+    margin-top: 40px;
+    padding-top: 16px;
+    font-size: 14px;
+
+    p {
+      margin: 0;
+      color: #aaa;
+    }
+
+    .rightLinks {
+      text-align: right;
+
+      a {
+        color: #aaa;
+        margin-left: 12px;
+        transition: 0.2s;
+
+        &:hover {
+          color: #fff;
+        }
+      }
+    }
+  }
+}
+.footerRow{
+    justify-content: space-between;
+}
+/* 📱 Адаптив */
+@media (max-width: 768px) {
+  .footer {
+    text-align: center;
+
+    .rightLinks {
+      text-align: center !important;
+      margin-top: 10px;
+    }
+
+    .socials {
+      justify-content: center;
+    }
+    .footerRow{
+    justify-content: center;
+}
+  }
+}

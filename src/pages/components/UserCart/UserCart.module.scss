@@ -1,0 +1,38 @@
+.userCart{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    a{
+font-size: 16px;
+font-weight: 600;
+color: #181A20;
+    }
+}
+.userCartInfo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 8px;
+}
+.userImage{
+    border-radius: 50%;
+    overflow: hidden;
+    border: 7px solid #FFC107;
+    margin-bottom: 13px;
+}
+.userPosition{
+        font-size: 14px;
+        font-weight: 600;
+        color: #6C727F;
+}
+.userProperities{
+            font-size: 12px;
+        font-weight: 400;
+        color: #181A20;
+        span{
+            margin-left: 3px;
+        }
+}

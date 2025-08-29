@@ -1,0 +1,19 @@
+{
+    "articles": [
+        {
+            "imgsrc": "/assets/img/article1.jpg",
+            "articleTitle": "Unveils the Best Canadian Cities for Biking and Walk",
+            "articleText": "Lorem ipsum dolor sit amet, consectetur adipiscing. Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+        },
+        {
+            "imgsrc": "/assets/img/article2.jpg",
+            "articleTitle": "Diamond Manor Apartment in the New York and Service",
+            "articleText": "Lorem ipsum dolor sit amet, consectetur adipiscing. Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+        },
+        {
+            "imgsrc": "/assets/img/article3.jpg",
+            "articleTitle": "7 Simple Ways to Keep Your Kids’ Toys From Taking Over Your Home",
+            "articleText": "Lorem ipsum dolor sit amet, consectetur adipiscing. Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+        }
+    ]
+}

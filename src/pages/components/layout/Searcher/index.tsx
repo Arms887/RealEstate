@@ -6,7 +6,7 @@ export default function Searcher() {
   const { t } = useTranslation("common");
 
   return (
-    <div>
+    <div className={styles.SearchParentBlock}>
       <div className={styles.SearchBlock}>
         <div className={styles.SearchBlockTop}>
           <div className={activeDiv === 1 ? styles.active : styles.inactive}

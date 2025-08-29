@@ -39,8 +39,8 @@
         font-size: 15px;
         font-weight: 600;
     margin-bottom: 4px !important;
-        overflow-y: scroll;         // или overflow-x/overflow-y
-  -ms-overflow-style: none;  // для IE и Edge
+        overflow-y: scroll;         
+  -ms-overflow-style: none;  
   scrollbar-width: none; 
   flex-wrap: nowrap;
 }

@@ -20,5 +20,23 @@
       "Exclusive Agents: Access to a network of exclusive real estate agents ready to assist"
     ],
     "cta": "Start your smarter search today and discover your ideal place in seconds."
-  }
+  },
+  "SectionFourTitle":"Discover Popular Properties",
+  "SectionFourButtons":[
+    "Newly Listed",
+    "For Sale",
+    "For Rent",
+    "Price Reduces"
+  ],
+  "SeeAllProperties":"See All Properties",
+  "Our Exclusive Agents":"Our Exclusive Agents",
+  "OEXText":"Connect with top-rated agents powered by smart recommendations.",
+  "See All Agents":"See All Agents",
+  "Properties": "Properties",
+  "SixSectionTitle": "Latest Housing News",
+  "SixSectionText": "Aliquam lacinia diam quis lacus euismod",
+  "SevenSectionTitle":"Stay Updated with Latest News",
+  "SevenSectionText": "Get the latest real estate news and insights delivered to your inbox",
+  "SevenSectionInputPlaceholder":"Enter Your Email Address",
+  "Subsribe":"Subsribe"
 }

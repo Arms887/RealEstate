@@ -1,0 +1,34 @@
+.sliderWrapper {
+  position: relative;
+  width: 100%;
+}
+
+.dotsWrapper {
+  margin-top: 15px;
+  display: flex;
+  justify-content: center;
+
+  ul {
+    display: flex;
+    gap: 8px;
+    list-style: none;
+  }
+}
+
+.dotBtn {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: none;
+  background: gray;
+  cursor: pointer;
+  transition: 0.3s;
+
+  &:hover {
+    background: black;
+  }
+}
+
+.slick-active button {
+  background: blue !important;
+}

@@ -1,5 +1,3 @@
-"use client";
-
 import { useEffect, useState } from "react";
 import styles from "./header.module.scss";
 import Link from "next/link";
@@ -63,8 +61,8 @@ export default function Header() {
                 color: "white",
               }}
               options={[
-                { value: "en", label: "EN" },
                 { value: "ru", label: "RU" },
+                { value: "en", label: "EN" },
               ]}
             />
           </div>

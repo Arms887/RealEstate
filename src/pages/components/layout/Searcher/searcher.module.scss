@@ -3,14 +3,24 @@
     flex-direction: column;
     position: relative;
     margin-top: 40px;
+    width: 100%;
+}
+
+.SearchParentBlock {
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
 }
 
 .SearchBlockTop {
     display: flex;
     align-items: center;
     gap: 7px;
-position: absolute;
-top: -38px;
+    position: absolute;
+    top: -38px;
+
     div {
         padding: 10px 20px;
         border-radius: 10px 10px 0 0;
@@ -45,18 +55,18 @@ top: -38px;
     background-color: #ffffff;
     border-radius: 0 10px 10px 10px;
     padding: 15px;
-    width: 600px;
+    width: 100%;
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
     border: 1px solid #4E5562;
 
     input {
         flex: 1;
-        padding: 12px 15px;
+        padding: 9px 0 9px 12px;
         border: 1px solid #E9E9E9;
         border-radius: 8px;
         outline: none;
         font-size: 14px;
-        color: #333;
+        color: #181A20;
         background-color: #F7F7F7;
     }
 
@@ -66,5 +76,15 @@ top: -38px;
         border-radius: 8px;
         padding: 18px;
         cursor: pointer;
+    }
+}
+
+@media (max-width: 1300px) {
+    .SearchParentBlock {
+        width: 90%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
     }
 }

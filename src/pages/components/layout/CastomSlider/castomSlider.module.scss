@@ -1,0 +1,39 @@
+.sliderWrapper {
+  position: relative;
+
+  :global(.slick-list) {
+    padding-right: 30px; // добавляем внутренний паддинг, чтобы последний слайд не обрезался
+  }
+
+  :global(.slick-slide > div) {
+    margin-right: 15px;
+    margin-left: 15px;
+  }
+:global(.slick-slide > div:not(:last-child)) {
+  margin-right: 30px;
+}
+
+  /* стрелки */
+  .arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: transparent;
+    border-radius: 50%;
+    padding: 8px;
+    cursor: pointer;
+    z-index: 10;
+    border: none;
+    outline: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  }
+  .arrowLeft { left: -40px; }
+  .arrowRight { right: -40px; }
+  @media (max-width: 992px) {
+      .arrowLeft { left: -20px; }
+  .arrowRight { right: -20px; }
+}
+}
